@@ -1,0 +1,8 @@
+interface:
+  display_name: "Data Broker Opt-Out"
+  short_description: "Find and remove your personal information from data brokers"
+  brand_color: "#0EA5E9"
+  default_prompt: "Use $data-broker-opt-out to find and remove my personal information from data brokers and people-search sites."
+
+policy:
+  allow_implicit_invocation: true
