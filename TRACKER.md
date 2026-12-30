@@ -67,7 +67,7 @@ No **High** sites yet: no site has been opened and confirmed as showing this use
 | YourAdChoices Canada | Marketing | https://youradchoices.ca/en/tools |
 | California DROP | Public records | https://privacy.ca.gov/drop/ |
 
-**Low** = every remaining entry in the six live category files (815 entries). Work Medium first, then Low in batches.
+**Low** = every remaining entry in the six live category files (814 entries). Work Medium first, then Low in batches.
 
 ## Next
 
